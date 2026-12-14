@@ -83,11 +83,11 @@ Hits@20 di sini adalah proporsi pasangan positif pada 20 skor tertinggi.
 
 ## 👥 Tim
 
-- Yogi Ramadhani (Ketua)
-- Dimas Kurniawan
-- Faishal Bayu Pratama
-- Muhammad Hilmi Musayffa
-- Azriel Kevin Alfarizqi
+- Yogi Ramadhani (Ketua) - [23031554198]
+- Dimas Kurniawan - [23031554067]
+- Faishal Bayu Pratama - [23031554092]
+- Muhammad Hilmi Musayffa - [23031554128]
+- Azriel Kevin Alfarizqi - [23031554190]
 
 ## 📚 Sumber Data
 
